@@ -1,0 +1,12 @@
+{
+  "name": "F & T Guide - Financial Intelligence & Tax Filing",
+  "short_name": "F & T Guide",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3f9",
+  "theme_color": "#0b2e6f",
+  "icons": [
+    { "src": "logo.png", "sizes": "256x256", "type": "image/png", "purpose": "any" }
+  ]
+}
